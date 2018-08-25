@@ -10,3 +10,7 @@ https://www.cnblogs.com/-10086/p/5171263.html
 
 chrome消息传递
 https://crxdoc-zh.appspot.com/extensions/messaging
+
+怎么在网页中打开你的app 
+https://segmentfault.com/a/1190000005967865?utm_source=tuicool&utm_medium=referral
+
