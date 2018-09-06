@@ -15,3 +15,6 @@ https://crxdoc-zh.appspot.com/extensions/messaging
 https://segmentfault.com/a/1190000005967865?utm_source=tuicool&utm_medium=referral
 
 https://chromium.googlesource.com/chromium/src/+/c8bc830d86b90921cebbc428072b4a43f9bec372%5E%21/#F0
+
+Chrome Custom Tabs：
+https://www.300168.com/yidong/show-2751.html
