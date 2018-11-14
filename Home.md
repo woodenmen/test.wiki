@@ -37,3 +37,8 @@ adb forward tcp:9222 localabstract:chrome_devtools_remote
 chrome://inspect
 http://localhost:9222/json
 chrome-devtools://devtools/bundled/inspector.html?
+
+
+用这个命令
+adb shell rm -rf /data/log/android_logs && adb reboot && adb wait-for-device && adb shell sleep 30 && adb pull /data/log/android_logs .
+抓里面的前30s开机日志
